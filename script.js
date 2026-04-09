@@ -20,10 +20,14 @@ searchBar.addEventListener('keypress', (e) => {
 
 // App Links
 const apps = [
-    { name: 'GitHub', url: 'https://github.com' },
-    { name: 'Canvas', url: 'https://canvas.instructure.com' },
-    { name: 'StackOverflow', url: 'https://stackoverflow.com' },
-    { name: 'CodePen', url: 'https://codepen.io' }
+    { name: 'Snake Game', url: 'https://snake.io' },
+    { name: '2048', url: 'https://play2048.co' },
+    { name: 'Tetris', url: 'https://tetris.com/play-tetris' },
+    { name: 'Pac-Man', url: 'https://pacman.com' },
+    { name: 'Flappy Bird', url: 'https://flappybird.io' },
+    { name: 'Minecraft Classic', url: 'https://classic.minecraft.net' },
+    { name: 'Run 3', url: 'https://run3.io' },
+    { name: 'Slope', url: 'https://slope.io' }
 ];
 
 const grid = document.getElementById('linkGrid');
