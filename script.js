@@ -27,7 +27,8 @@ const apps = [
     { name: 'Flappy Bird', url: 'https://flappybird.io' },
     { name: 'Minecraft Classic', url: 'https://classic.minecraft.net' },
     { name: 'Run 3', url: 'https://run3.io' },
-    { name: 'Slope', url: 'https://slope.io' }
+    { name: 'Slope', url: 'https://slope.io' },
+    { name: 'Basket Bros', url: 'https://basketbros.io' }
 ];
 
 const grid = document.getElementById('linkGrid');
